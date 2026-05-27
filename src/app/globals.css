@@ -1,0 +1,149 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Talk with Flavour design tokens (borai brand)
+ * Layout rhythm inspired by References/Portfolio website design
+ */
+@layer base {
+  :root {
+    --surface: 15 35 24;
+    --surface-raised: 26 58 42;
+    --surface-mid: 36 77 55;
+
+    --ink: 245 240 232;
+    --ink-muted: 200 194 182;
+    --ink-faint: 58 107 80;
+
+    --accent: 74 222 128;
+    --accent-soft: 134 239 172;
+    --accent-ink: 15 35 24;
+
+    --rule: rgba(245, 240, 232, 0.15);
+    --rule-accent: rgba(74, 222, 128, 0.4);
+
+    color-scheme: dark;
+  }
+
+  .light {
+    --surface: 245 240 232;
+    --surface-raised: 237 232 223;
+    --surface-mid: 255 253 247;
+
+    --ink: 15 35 24;
+    --ink-muted: 46 94 67;
+    --ink-faint: 58 107 80;
+
+    --accent: 46 94 67;
+    --accent-soft: 36 77 55;
+    --accent-ink: 245 240 232;
+
+    --rule: rgba(15, 35, 24, 0.14);
+    --rule-accent: rgba(46, 94, 67, 0.4);
+
+    color-scheme: light;
+  }
+
+  .theme-inverted {
+    --surface: 245 240 232;
+    --surface-raised: 237 232 223;
+    --surface-mid: 255 253 247;
+    --ink: 15 35 24;
+    --ink-muted: 46 94 67;
+    --ink-faint: 58 107 80;
+    --accent: 46 94 67;
+    --accent-soft: 36 77 55;
+    --accent-ink: 245 240 232;
+    --rule: rgba(15, 35, 24, 0.14);
+    --rule-accent: rgba(46, 94, 67, 0.4);
+    color-scheme: light;
+  }
+
+  .light .theme-inverted {
+    --surface: 15 35 24;
+    --surface-raised: 26 58 42;
+    --surface-mid: 36 77 55;
+    --ink: 245 240 232;
+    --ink-muted: 200 194 182;
+    --ink-faint: 58 107 80;
+    --accent: 74 222 128;
+    --accent-soft: 134 239 172;
+    --accent-ink: 15 35 24;
+    --rule: rgba(245, 240, 232, 0.15);
+    --rule-accent: rgba(74, 222, 128, 0.4);
+    color-scheme: dark;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: rgb(var(--surface));
+    color: rgb(var(--ink));
+    font-family: theme("fontFamily.body");
+    line-height: 1.6;
+    min-height: 100dvh;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    text-wrap: balance;
+    line-height: 1.1;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@layer utilities {
+  .hero-gradient::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(
+        ellipse 80% 60% at 50% 20%,
+        rgb(var(--accent) / 0.05) 0%,
+        transparent 70%
+      ),
+      radial-gradient(
+        ellipse 60% 80% at 80% 80%,
+        rgb(var(--surface-raised) / 0.65) 0%,
+        transparent 70%
+      );
+    pointer-events: none;
+  }
+
+  .rise-in {
+    animation: rise-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  @keyframes rise-in {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
