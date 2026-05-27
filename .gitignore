@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# next
+.next/
+out/
+
+# env
+.env
+.env*.local
+
+# tooling
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# os / editor
+.DS_Store
+*.log
+
+# local design references (not shipped)
+References/
