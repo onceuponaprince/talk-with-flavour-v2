@@ -15,7 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `pnpm-lock.yaml` and development scripts (`dev`, `build`, `lint`, `check-types`).
 - `.gitignore` excluding build output, env files, and local `References/`.
 
-[Unreleased]: https://github.com/onceuponaprince/talk-with-flavour-v2/compare/v0.6.0...HEAD
+[Unreleased]: https://github.com/onceuponaprince/talk-with-flavour-v2/compare/v0.7.0...HEAD
 [0.1.0]: https://github.com/onceuponaprince/talk-with-flavour-v2/releases/tag/v0.1.0
 
 ## [0.2.0] - 2026-05-27
@@ -61,3 +61,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `useFallbackDecision` orchestrator: static grid when reduced motion, save-data, or slow network.
 
 [0.6.0]: https://github.com/onceuponaprince/talk-with-flavour-v2/compare/v0.5.0...v0.6.0
+
+## [0.7.0] - 2026-05-27
+
+### Added
+
+- Home page wiring, public assets (favicon, demo images, lens model), README, and CHECKPOINTS.
+
+[0.7.0]: https://github.com/onceuponaprince/talk-with-flavour-v2/compare/v0.6.0...v0.7.0
