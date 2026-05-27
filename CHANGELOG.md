@@ -15,7 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `pnpm-lock.yaml` and development scripts (`dev`, `build`, `lint`, `check-types`).
 - `.gitignore` excluding build output, env files, and local `References/`.
 
-[Unreleased]: https://github.com/onceuponaprince/talk-with-flavour-v2/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/onceuponaprince/talk-with-flavour-v2/compare/v0.4.0...HEAD
 [0.1.0]: https://github.com/onceuponaprince/talk-with-flavour-v2/releases/tag/v0.1.0
 
 ## [0.2.0] - 2026-05-27
@@ -35,3 +35,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Shared scroll-spy via `ActiveSectionProvider` and `site-nav` configuration.
 
 [0.3.0]: https://github.com/onceuponaprince/talk-with-flavour-v2/compare/v0.2.0...v0.3.0
+
+## [0.4.0] - 2026-05-27
+
+### Added
+
+- Marketing sections: Hero, Brand Marquee, Behind the Counter, Logistics, What You Get, Pricing, Booking.
+- Borai copy and Motion-powered marquee.
+
+[0.4.0]: https://github.com/onceuponaprince/talk-with-flavour-v2/compare/v0.3.0...v0.4.0
