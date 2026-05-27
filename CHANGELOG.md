@@ -15,7 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `pnpm-lock.yaml` and development scripts (`dev`, `build`, `lint`, `check-types`).
 - `.gitignore` excluding build output, env files, and local `References/`.
 
-[Unreleased]: https://github.com/onceuponaprince/talk-with-flavour-v2/compare/v0.5.0...HEAD
+[Unreleased]: https://github.com/onceuponaprince/talk-with-flavour-v2/compare/v0.6.0...HEAD
 [0.1.0]: https://github.com/onceuponaprince/talk-with-flavour-v2/releases/tag/v0.1.0
 
 ## [0.2.0] - 2026-05-27
@@ -52,3 +52,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Selected Work static gallery: six case study tiles and responsive 2-column grid.
 
 [0.5.0]: https://github.com/onceuponaprince/talk-with-flavour-v2/compare/v0.4.0...v0.5.0
+
+## [0.6.0] - 2026-05-27
+
+### Added
+
+- Lens refraction scroll gallery (R3F + drei) with case study images and HTML copy overlay.
+- `useFallbackDecision` orchestrator: static grid when reduced motion, save-data, or slow network.
+
+[0.6.0]: https://github.com/onceuponaprince/talk-with-flavour-v2/compare/v0.5.0...v0.6.0
